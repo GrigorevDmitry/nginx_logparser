@@ -1,8 +1,8 @@
 def count_by(x, n):
-    z=[]
+    array=[]
     for i in range(1, n+1):
-        z.append(i*x)
-    return z
+        array.append(i*x)
+    return array
     """
     Return a sequence of numbers counting by `x` `n` times.
     """
