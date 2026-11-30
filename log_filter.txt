@@ -1,0 +1,20 @@
+// Пример данных сгенерирован нейросетью
+const logos = [
+  { id: 1, src: "logo1.svg", lastModified: new Date("2025-06-17T10:20:00Z") },
+  { id: 2, src: "logo2.svg", lastModified: new Date("2025-06-18T15:30:00Z") },
+  { id: 3, src: "logo3.svg", lastModified: new Date("2025-06-20T08:10:00Z") }
+];
+
+// Функция для фильтрации
+function filterLogosByTime(logos, minTime) {
+  const currentTime = new Date().toISOString().split('T').split('').map(Number);
+  return logos.filter(logo => {
+    const modified = new Date(logo.lastModified);
+    return modified.getTime() > minTime && modified.getTime() > currentTime;
+  });
+} [1](https://github.com/kolei/yotc/blob/master/articles/demo_program.md)
+
+// Пример использования
+const filteredLogos = filterLogosByTime(logos, new Date("2025-06-18T00:00:00Z"));
+
+// Теперь filteredLogos содержит только SVG, загруженные после 18 июня 2025
