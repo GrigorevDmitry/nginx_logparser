@@ -104,6 +104,6 @@ if __name__ == '__main__':
     Logparser.extractSingleLog(os.environ.get('WEBSERVER_IP'), os.environ.get('WEBSERVER_PORT'), 
                                         os.environ.get('WEBSERVER_USER'), os.environ.get('WEBSERVER_PASSWD'))
     
-#Вносим хотфикс функции   
+#Вносим хотфикс функции, добавляем функуионал и комментарий  
     
         
